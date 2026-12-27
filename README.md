@@ -1,6 +1,6 @@
 # 하루 · Haru 韩语
 
-A non-commercial Korean language study web app for Chinese-speaking learners. Static HTML, CSS and JavaScript; study data stays in the user's own browser. [Open Haru](https://jjjjjub.github.io/haru/) to learn. All four test modes and interval review advance automatically on correct answers; incorrect answers show the full word details.
+A non-commercial Korean language study web app for Chinese-speaking learners. Static HTML, CSS and JavaScript; study data stays in the user's own browser. [Open Haru](https://jjjjjub.github.io/haru/) to learn. All four test modes and interval review advance automatically on correct answers; incorrect answers turn the card horizontally to reveal full word details.
 
 ## Word data and licenses
 
