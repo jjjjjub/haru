@@ -7,3 +7,11 @@ A non-commercial Korean language study web app for Chinese-speaking learners. St
 The 60 original practice vocabulary entries and grammar are original learning examples. The Korean Basic Dictionary text data in `krdict/` is adapted from the National Institute of Korean Language, under [CC BY-SA 2.0 KR](https://creativecommons.org/licenses/by-sa/2.0/kr/); see [the dictionary data license](https://jjjjjub.github.io/haru/krdict-LICENSE.txt) and [official copyright policy](https://krdict.korean.go.kr/kor/kboardPolicy/copyRightTermsInfo). Third-party voice-runtime licenses are in `vendor/`. The integrated 金龙一《TOPIK必备单词》2017 vocabulary is provided for free non-commercial study under the publisher’s source PDF notice; copyright belongs to 华东理工大学出版社. See [TOPIK copyright notice](https://jjjjjub.github.io/haru/TOPIK-COPYRIGHT.txt). This vocabulary is separate from the dictionary CC license and is not offered under an open-source license. Personal learning history and custom imports remain local; no user account or ChatGPT subscription is required.
 
 The system speech option has no hosted API dependency. Optional model-based speech requires downloading the separately licensed model and may not be accessible from every network.
+
+## Haru update (2026-12-28)
+
+The three included study decks have 31,808 pretranslated Korean example sentences and collocations. Matching translations are loaded from static shards and cached without an online translation API. Imported vocabulary with existing matching text or supplied translations can display them; unseen text needs a future translation batch. Complete Chinese example sentences receive Chinese punctuation and phrases have no terminal punctuation. Search, whole-book learning progress, all test modes, horizontal error correction, and browser-local study records are preserved. The system speech error reminder appears once per session and can be dismissed permanently using the browser-local setting.
+
+The generated translations adapt Korean Basic Dictionary data and are distributed under CC BY-SA 2.0 KR; see [translation attribution and license](https://jjjjjub.github.io/haru/MT-LICENSE.txt). No translation model weights are included.
+
+作者邮箱：Jubilerubies@gmail.com · 仅限个人免费学习使用
