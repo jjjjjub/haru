@@ -15,3 +15,7 @@ The three included study decks have 31,808 pretranslated Korean example sentence
 The generated translations adapt Korean Basic Dictionary data and are distributed under CC BY-SA 2.0 KR; see [translation attribution and license](https://jjjjjub.github.io/haru/MT-LICENSE.txt). No translation model weights are included.
 
 作者邮箱：Jubilerubies@gmail.com · 仅限个人免费学习使用
+
+## Learning data durability update
+
+The homepage now displays whole-book progress. Existing local progress keys and vocabulary IDs are preserved; a separate local progress mirror and IndexedDB snapshots protect against missing primary records. Learning backups can be exported and merged back locally, including imported wordbooks and check-in history. Clearing all site storage or changing devices still requires a backup file.
