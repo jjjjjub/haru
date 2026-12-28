@@ -19,3 +19,7 @@ The generated translations adapt Korean Basic Dictionary data and are distribute
 ## Learning data durability update
 
 The homepage now displays whole-book progress. Existing local progress keys and vocabulary IDs are preserved; a separate local progress mirror and IndexedDB snapshots protect against missing primary records. Learning backups can be exported and merged back locally, including imported wordbooks and check-in history. Clearing all site storage or changing devices still requires a backup file.
+
+## Relation glosses update
+
+Chinese meanings are shown for synonyms, antonyms and related words using context-aware Korean Basic Dictionary sense matching. All 2,264 relation occurrences in the three TOPIK decks have a Chinese gloss, including 65 curated fallback occurrences; broader dictionary relations with no reliable source gloss are labelled as unavailable. The static relation gloss shards are cached on demand. Existing learning-data backup mechanisms are unchanged.
