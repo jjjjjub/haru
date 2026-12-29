@@ -23,3 +23,7 @@ The homepage now displays whole-book progress. Existing local progress keys and 
 ## Relation glosses update
 
 Chinese meanings are shown for synonyms, antonyms and related words using context-aware Korean Basic Dictionary sense matching. All 2,264 relation occurrences in the three TOPIK decks have a Chinese gloss, including 65 curated fallback occurrences; broader dictionary relations with no reliable source gloss are labelled as unavailable. The static relation gloss shards are cached on demand. Existing learning-data backup mechanisms are unchanged.
+
+## Sense-specific translation and learning update (2026-12-29)
+
+Translation keys now include the dictionary entry, sense, example/collocation type, and Korean text so different meanings no longer reuse a translation solely by matching Korean text. Similar senses are grouped with separate nested bullets. The previous/next lesson controls preserve current-session history and support correcting ratings. Whole-book progress is now inside the blue learning card rather than a separate card. 566 translation occurrences were curated; 3,056 flagged occurrences are withheld pending review, 28,631 are machine-translation references not individually verified, and one is missing. Existing browser-local study records and public TOPIK copyright notices are preserved.
