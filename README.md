@@ -52,3 +52,9 @@ Four independently selectable wordbooks use curated existing National Institute 
 ## Compact origins and manual version refresh v64 (2026-12-30)
 
 Word cards and homograph headings omit absent or ambiguous etymology instead of showing a placeholder; all recorded origins remain available. The homepage footer now includes a "刷新版本" button. It checks for service-worker updates with a bounded wait, refreshes the same-origin page with a one-use cache-busting query, and preserves local study progress, imported books and settings. When offline it shows a status rather than reloading. No storage is cleared.
+
+## Answer-choice review correction v65 (2026-12-30)
+
+Interval review and single-word review default to Korean → Chinese. Choice practice speaks the exact selected Korean word immediately when tapped; Chinese → Korean never reads out the target or offers an answer-revealing speaker before selection. Incorrect choices are marked red with their Korean word and existing primary Chinese meaning for 1.2 seconds, then the target's correction card flips into view. The selected incorrect word and meaning remain visible on the back. Return to retry the same question with the same options until correct; only then advance. First-attempt accuracy and existing review history count each question once, not every retry. The corrected question remains an initial mistake in interval scheduling. Brief selection locks prevent duplicate taps and stale timers from changing another session. Spelling behavior and all earlier features are unchanged.
+
+The 19 consonant tiles now speak demonstration syllables with ㅏ instead of the letter names, with silent ㅇ onset and nasal final demonstrated by 아, 앙. Secondary consonant-name text is removed; all 21 vowel sounds and 40 tiles remain.
