@@ -27,3 +27,7 @@ Chinese meanings are shown for synonyms, antonyms and related words using contex
 ## Sense-specific translation review v59 (2026-12-29)
 
 Multi-sense and homograph examples and collocations in all three TOPIK decks have been reviewed using their precise dictionary entry and sense: beginner 14,321/14,321, intermediate 5,494/5,494, advanced 4,331/4,331 (24,146 total). Correct existing translations were retained, incorrect translations corrected, and missing translations supplied. Single-sense translations remain unchanged. The expanded dictionary is outside this review scope. The data coverage and sense-matching tests pass; this is not a guarantee that every translation is free from error. No runtime translation API is required. Existing browser-local study data and learning functions are preserved.
+
+## Hangul pronunciation practice v60 (2026-12-29)
+
+The practice section includes a tappable 40-letter Korean Hangul chart (19 consonants and 21 vowels); pronunciation uses the user's selected existing Korean voice engine. The homepage footer displays the release version and update date. All previous learning, review, and saved progress remain unchanged. Translation data is identical to v59.
