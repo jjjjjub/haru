@@ -31,3 +31,7 @@ Multi-sense and homograph examples and collocations in all three TOPIK decks hav
 ## Hangul pronunciation practice v60 (2026-12-29)
 
 The practice section includes a tappable 40-letter Korean Hangul chart (19 consonants and 21 vowels); pronunciation uses the user's selected existing Korean voice engine. The homepage footer displays the release version and update date. All previous learning, review, and saved progress remain unchanged. Translation data is identical to v59.
+
+## Sense-family organization v61 (2026-12-29)
+
+Reviewed 1,223 multi-sense dictionary entries across the three TOPIK decks, covering 4,461 source senses. Display-only semantic families group related meanings, and separate genuinely different meanings even when their Chinese glosses match. Each child retains its original entry ID, sense index, definition, examples, collocations and translation. Expanded dictionary entries retain the existing display behavior. No translation or study-history data changed.
