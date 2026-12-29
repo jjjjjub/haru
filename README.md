@@ -35,3 +35,8 @@ The practice section includes a tappable 40-letter Korean Hangul chart (19 conso
 ## Sense-family organization v61 (2026-12-29)
 
 Reviewed 1,223 multi-sense dictionary entries across the three TOPIK decks, covering 4,461 source senses. Display-only semantic families group related meanings, and separate genuinely different meanings even when their Chinese glosses match. Each child retains its original entry ID, sense index, definition, examples, collocations and translation. Expanded dictionary entries retain the existing display behavior. No translation or study-history data changed.
+
+
+## Learning example emphasis and spelling practice v62 (2026-12-30)
+
+Examples use bold emphasis for identifiable Korean headwords and conservative inflected matches; no translation data or online API is changed. Spelling practices only learned entries in the active wordbook, in their original order. Incorrect syllables are marked red in a character-by-character comparison; missing syllables are marked without revealing the answer. After five incorrect submissions or selecting “I don’t know”, the existing horizontal definition card appears; returning repeats the same word. Only correct spelling advances. Accuracy is based on the first submission per word, so retrying does not inflate historical review metrics. No existing progress/storage keys are changed.
